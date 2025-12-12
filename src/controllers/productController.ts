@@ -31,7 +31,7 @@ export const getProductById = async (req: Request, res: Response) => {
 export const createProduct = async (req: Request, res: Response) => {
   try {
     const productData = req.body as Product;
-    // minimal validation (you can add more)
+    
     if (!productData.name || !productData.size || !productData.color || !productData.price || !productData.stockQuantity || !productData.categoryId) {
       return res.status(400).json({ message: 'Missing required fields' });
     }

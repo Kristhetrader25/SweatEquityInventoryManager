@@ -1,5 +1,5 @@
 export interface Category {
-  categoryId?: number;   // optional when creating
+  categoryId?: number;  
   name: string;
   description?: string;
 }

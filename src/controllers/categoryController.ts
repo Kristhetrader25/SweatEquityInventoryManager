@@ -76,7 +76,7 @@ export const deleteCategory = async (req: Request, res: Response) => {
 
     res.status(204).send();
   } catch (err: any) {
-    // handle foreign key constraint (if a category is used by products)
+    
     console.error('Error deleting category', err);
     res.status(500).json({ message: 'Unable to delete category (may be in use by products)' });
   }
